@@ -1,16 +1,91 @@
-.about { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 2rem; padding: 3rem clamp(1rem, 4vw, 3rem); }
-.about-image img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.about-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; text-align: center; }
-.about-cards h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
-.about-cards p { overflow-wrap: anywhere; }
-.about-title > span { color: var(--main); font-size: var(--sub-text); }
-.about-title h2 { color: var(--font-color); font-size: clamp(2rem, 4vw, 3rem); }
-.about-text p { color: var(--grey); font-size: var(--sub-text); }
-
-@media (max-width: 1024px) {
-    .about { grid-template-columns: 1fr 1fr; }
-    .about-text { grid-column: 1 / -1; order: -1; }
+.about{
+    width: 100%;
+    height: 100%;
+    padding: 1rem 2rem;
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    align-items: start;
+    gap: 2rem;
 }
-@media (max-width: 640px) {
-    .about { grid-template-columns: 1fr; }
+
+.about .about-image{
+    width: 100%;
+    height: 100%;
+}
+
+.about-image img{
+    width: 100%;
+    height: 100%;
+}
+
+.about .about-cards{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.about .about-cards .card{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10px;
+}
+
+.about-cards .card h2{
+    font-size: 2.5rem;
+}
+
+.about-cards .card p{
+    font-size: 1.2rem;
+}
+
+.about .about-text{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-text .about-title span:nth-child(1):before{
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: 100px;
+    background-color: var(--grey);
+    top: 50%;
+    right: -110px;
+    transform: translateY(-50%);
+}   
+
+.about-title span{
+    color: var(--main);
+    font-size: var(--sub-text);
+    position: relative;
+}
+
+.about-title h2{
+    color: var(--font-color);
+    font-size: 3rem;
+}
+
+.about-title h2 > span{
+    font-size: 3rem;
+}
+
+.about-text p{
+    color: var(--grey);
+    font-size: var(--sub-text);
+}
+@media (max-width: 1024px) {
+    .about { grid-template-columns: 1fr; padding: 2rem 1.25rem; }
+    .about .about-image, .about-image img { height: auto; }
+}
+@media (max-width: 480px) {
+    .about .about-cards { flex-direction: column; align-items: stretch; }
 }

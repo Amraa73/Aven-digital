@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 
 import "../style/Home.css";
 import "../style/Service.css";
@@ -16,8 +16,8 @@ import { LuSend } from "react-icons/lu";
 import { AiFillInstagram } from "react-icons/ai";
 
 import Logo from "../img/logo.png"
-
-const aboutImg = `${import.meta.env.BASE_URL}bg.png`;
+import AboutImg from "/bg.png";
+import ContactImg from "/contact-bg.jfif";
 
 function Home() {
     const [menuOpen, setMenuOpen] = useState(false);
@@ -29,7 +29,7 @@ function Home() {
             {/* header */}
             <header className="header">
                 <div className="logo">
-                    <img src={Logo} width={50} alt="" />
+                    <img src={Logo} width={50}/>
                     <a href="#home" onClick={closeMenu}>AVEN</a>
                 </div>
 
@@ -131,7 +131,7 @@ function Home() {
             {/* About */}
             <div className="about" id="about">
                 <div className="about-image">
-                    <img src={aboutImg} alt="Aven studio" />
+                    <img src={AboutImg} />
                 </div>
                 <div className="about-cards">
                     <div className="card">
@@ -188,7 +188,7 @@ function Home() {
                         </div>
                     </div>
                     <div className="contact-button">
-                        <button className="cta-btn" type="button">
+                        <button className="contact-btn">
                             Contact us
                             <FaArrowRight className="contact-btn-icon"/>
                         </button>
@@ -202,9 +202,9 @@ function Home() {
                     <p>2026 AVEN. All Rights reserved.</p>
                 </div>
                 <div className="footer-right">
-                    <a href="#" aria-label="Facebook"><FaFacebook className="foot-icon"/></a>
-                    <a href="#" aria-label="Instagram"><AiFillInstagram className="foot-icon"/></a>
-                    <a href="#" aria-label="YouTube"><FaYoutube className="foot-icon"/></a>
+                    <a href="#"><FaFacebook className="foot-icon"/></a>
+                    <a href="#"><AiFillInstagram className="foot-icon"/></a>
+                    <a href="#"><FaYoutube className="foot-icon"/></a>
                 </div>
             </div>
         </div>
