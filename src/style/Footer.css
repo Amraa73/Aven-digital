@@ -1,84 +1,42 @@
-.about{
+.footer{
     width: 100%;
-    height: 100%;
-    padding: 1rem 2rem;
-    display: grid;
-    grid-template-columns: 2fr 2fr 2fr;
-    align-items: start;
-    gap: 2rem;
-}
-
-.about .about-image{
-    width: 100%;
-    height: 100%;
-}
-
-.about-image img{
-    width: 100%;
-    height: 100%;
-}
-
-.about .about-cards{
-    width: 100%;
-    height: 100%;
+    height: auto;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    gap: 1rem;
+    padding: 0.3rem 2rem;
+    border-top: 1px solid var(--grey);
+    margin-top: 5rem;
 }
 
-.about .about-cards .card{
-    height: 100%;
-    width: 100%;
+.footer .footer-left{
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding-left: 10px;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
 }
 
-.about-cards .card h2{
-    font-size: 2.5rem;
-}
-
-.about-cards .card p{
-    font-size: 1.2rem;
-}
-
-.about .about-text{
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.about-text .about-title span:nth-child(1):before{
-    content: "";
-    position: absolute;
-    height: 1px;
-    width: 100px;
-    background-color: var(--grey);
-    top: 50%;
-    right: -110px;
-    transform: translateY(-50%);
-}   
-
-.about-title span{
-    color: var(--main);
-    font-size: var(--sub-text);
-    position: relative;
-}
-
-.about-title h2{
+.footer-left a{
+    text-decoration: none;
     color: var(--font-color);
-    font-size: 3rem;
+    font-weight: var(--font-weight);
 }
 
-.about-title h2 > span{
-    font-size: 3rem;
-}
-
-.about-text p{
-    color: var(--grey);
+.footer-left p{
+    color: var(--font-color);
     font-size: var(--sub-text);
+}
+
+.footer-right a{
+    text-decoration: none;
+    color: var(--grey);
+    margin: 5px;
+}
+
+.footer-right .foot-icon{
+    font-size: 1.3rem;
+}
+
+.footer-right a:hover{
+    color: var(--main);
 }
