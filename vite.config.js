@@ -8,6 +8,7 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
+  base:'/Aven-digital/',
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] })

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
 import "../style/Home.css";
 import "../style/Service.css";
@@ -16,8 +16,8 @@ import { LuSend } from "react-icons/lu";
 import { AiFillInstagram } from "react-icons/ai";
 
 import Logo from "../img/logo.png"
-import AboutImg from "/bg.png";
-import ContactImg from "/contact-bg.jfif";
+
+const aboutImg = `${import.meta.env.BASE_URL}bg.png`;
 
 function Home() {
     const [menuOpen, setMenuOpen] = useState(false);
@@ -25,11 +25,11 @@ function Home() {
     const closeMenu = () => setMenuOpen(false);
 
     return (
-        <div className="home">
+        <div className="home" id="home">
             {/* header */}
             <header className="header">
                 <div className="logo">
-                    <img src={Logo} width={50}/>
+                    <img src={Logo} width={50} alt="" />
                     <a href="#home" onClick={closeMenu}>AVEN</a>
                 </div>
 
@@ -86,7 +86,7 @@ function Home() {
                </div>
             </div>
             {/* service */}
-            <div className="service">
+            <div className="service" id="service">
                 <div className="service-title">
                     <span>Our services.</span>
                     <h2>
@@ -129,9 +129,9 @@ function Home() {
                 </div>
             </div>
             {/* About */}
-            <div className="about">
+            <div className="about" id="about">
                 <div className="about-image">
-                    <img src={AboutImg} />
+                    <img src={aboutImg} alt="Aven studio" />
                 </div>
                 <div className="about-cards">
                     <div className="card">
@@ -160,7 +160,7 @@ function Home() {
                 </div>
             </div>
             {/* Project */}
-            <div className="project">
+            <div className="project" id="project">
                 <div className="project-title">
                     <span>OUR WORK</span>
                     <h2>Selected <br /> <span>Projects.</span></h2>
@@ -188,7 +188,7 @@ function Home() {
                         </div>
                     </div>
                     <div className="contact-button">
-                        <button className="contact-btn">
+                        <button className="cta-btn" type="button">
                             Contact us
                             <FaArrowRight className="contact-btn-icon"/>
                         </button>
@@ -202,9 +202,9 @@ function Home() {
                     <p>2026 AVEN. All Rights reserved.</p>
                 </div>
                 <div className="footer-right">
-                    <a href="#"><FaFacebook className="foot-icon"/></a>
-                    <a href="#"><AiFillInstagram className="foot-icon"/></a>
-                    <a href="#"><FaYoutube className="foot-icon"/></a>
+                    <a href="#" aria-label="Facebook"><FaFacebook className="foot-icon"/></a>
+                    <a href="#" aria-label="Instagram"><AiFillInstagram className="foot-icon"/></a>
+                    <a href="#" aria-label="YouTube"><FaYoutube className="foot-icon"/></a>
                 </div>
             </div>
         </div>
