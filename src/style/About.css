@@ -82,10 +82,3 @@
     color: var(--grey);
     font-size: var(--sub-text);
 }
-@media (max-width: 1024px) {
-    .about { grid-template-columns: 1fr; padding: 2rem 1.25rem; }
-    .about .about-image, .about-image img { height: auto; }
-}
-@media (max-width: 480px) {
-    .about .about-cards { flex-direction: column; align-items: stretch; }
-}

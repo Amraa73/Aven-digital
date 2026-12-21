@@ -25,7 +25,7 @@ function Home() {
     const closeMenu = () => setMenuOpen(false);
 
     return (
-        <div className="home" id="home">
+        <div className="home">
             {/* header */}
             <header className="header">
                 <div className="logo">
@@ -86,7 +86,7 @@ function Home() {
                </div>
             </div>
             {/* service */}
-            <div className="service" id="service">
+            <div className="service">
                 <div className="service-title">
                     <span>Our services.</span>
                     <h2>
@@ -129,7 +129,7 @@ function Home() {
                 </div>
             </div>
             {/* About */}
-            <div className="about" id="about">
+            <div className="about">
                 <div className="about-image">
                     <img src={AboutImg} />
                 </div>
@@ -160,7 +160,7 @@ function Home() {
                 </div>
             </div>
             {/* Project */}
-            <div className="project" id="project">
+            <div className="project">
                 <div className="project-title">
                     <span>OUR WORK</span>
                     <h2>Selected <br /> <span>Projects.</span></h2>

@@ -134,9 +134,3 @@
     transition: all 0.2s ease;
     box-shadow: 1px 1px 10px var(--main);
 }
-@media (max-width: 1024px) {
-    .project { grid-template-columns: 1fr; padding: 2rem 1.25rem; }
-    .project .project-cards { flex-wrap: wrap; }
-    .project-cards .card { flex: 1 1 200px; min-height: 200px; }
-    .contact { flex-wrap: wrap; }
-}

@@ -325,16 +325,3 @@ body {
     font-size: var(--sub-text);
 }
 
-
-/* === Responsive: зөвхөн жижиг дэлгэц === */
-@media (max-width: 1024px) {
-    .main-content { height: auto; min-height: 100vh; padding: 5rem 1.25rem; }
-    .content-text h2 { font-size: clamp(2.25rem, 8vw, 5rem); line-height: 1.1; }
-}
-@media (max-width: 600px) {
-    .main-content { padding: 3rem 1rem; }
-    .content-text .min-title::before { width: 40px; right: -50px; }
-    .content-text span.sub br { display: none; }
-    .main-content .buttons { flex-wrap: wrap; height: auto; max-height: none; }
-    .main-content .buttons button { min-height: 40px; }
-}
