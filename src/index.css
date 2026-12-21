@@ -1,0 +1,11 @@
+:root{
+  --bg-color:#000;
+  --main:#d63031;
+  --second:#bdc3c7;
+  --font-color:#fff;
+  --font-weight:600;
+  --title-font:1.2rem;
+  --paragraph:0.95rem;
+  --sub-text:0.8rem;
+  --grey:#646464;
+}
